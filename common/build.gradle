@@ -1,0 +1,31 @@
+architectury {
+    common(rootProject.enabled_platforms.split(','))
+}
+
+dependencies {
+    modCompileOnly "net.fabricmc:fabric-loader:${rootProject.fabric_loader_version}"
+    modCompileOnly "com.tozyx.actionlimits:actionlimits-common-${rootProject.minecraft_version}:${rootProject.actionlimits_version}"
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation files(sourceSets.main.compileClasspath)
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+tasks.named('processResources') {
+    from(rootProject.file('LICENSE'))
+}
+
+tasks.named('sourcesJar') {
+    from(rootProject.file('LICENSE'))
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "elytraonce",
+  "version": "${version}",
+  "name": "Elytra Once",
+  "description": "An Action Limits add-on for crafting elytra.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.tozyx.elytraonce.fabric.ElytraOnceFabric"]
+  },
+  "depends": {
+    "fabricloader": ">=${fabric_loader_min_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21",
+    "actionlimits": ">=${actionlimits_version}"
+  }
+}
