@@ -5,6 +5,10 @@
   "name": "Elytra Once",
   "description": "An Action Limits add-on for crafting elytra.",
   "license": "MIT",
+  "icon": {
+    "256": "assets/elytraonce/icon-256.png",
+    "512": "assets/elytraonce/icon-512.png"
+  },
   "environment": "*",
   "entrypoints": {
     "main": ["com.tozyx.elytraonce.fabric.ElytraOnceFabric"]

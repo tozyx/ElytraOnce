@@ -6,6 +6,7 @@ license = "MIT"
 modId = "elytraonce"
 version = "${version}"
 displayName = "Elytra Once"
+logoFile = "assets/elytraonce/icon-512.png"
 description = "An Action Limits add-on for crafting elytra."
 
 [[dependencies.elytraonce]]
