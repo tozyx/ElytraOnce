@@ -6,6 +6,11 @@
 
 Elytra Once 添加了一条鞘翅配方，**每位玩家在同一存档中只能用它合成一次**，各维度共享额度。其他配方和末地船中的鞘翅不受影响。这个附属模组也演示了如何通过 Action Limits API 注册合成限制。
 
+## 安装环境
+
+- **多人游戏**：Fabric 和 NeoForge 均支持仅在服务端安装 Elytra Once 和 Action Limits。玩家无需在客户端安装这两个模组，即可使用鞘翅配方。服务器负责执行每人一次的限制。
+- **单人游戏**：在本地游戏实例中安装这两个模组。
+
 安装与加载器匹配的 Elytra Once 和 [Action Limits](https://www.curseforge.com/minecraft/mc-mods/action-limits) 0.1.1 或更高版本。Fabric 还需安装 Fabric API。
 
 ## 合成一件鞘翅
