@@ -6,7 +6,7 @@
 
 Elytra Once adds a recipe that each player can use **once per world save**. All dimensions share that allowance. Other recipes and elytra found in End ships are unaffected. This add-on also demonstrates how to register a crafting limit with Action Limits.
 
-Install Elytra Once and [Action Limits](https://www.curseforge.com/minecraft/mc-mods/action-limits) 0.1.0 or later for the same loader. Fabric also requires Fabric API.
+Install Elytra Once and [Action Limits](https://www.curseforge.com/minecraft/mc-mods/action-limits) 0.1.1 or later for the same loader. Fabric also requires Fabric API.
 
 ## Crafting one elytra
 
